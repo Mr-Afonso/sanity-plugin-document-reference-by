@@ -1,5 +1,11 @@
-import {WithReferringDocuments} from 'sanity'
-import {IntentButton, Preview, useSchema} from 'sanity'
+import {useReferringDocuments} from 'sanity'
+import {IntentButton, useSchema} from 'sanity'
+import {Preview} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
+
+const FULL_DOCUMENTS = []
+
+const WithReferringDocuments = ({children, id}) =>
+  children(useReferringDocuments(id, FULL_DOCUMENTS))
 
 const ReferencedBy = (props) => {
   const schema = useSchema()

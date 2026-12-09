@@ -1,3 +1,3 @@
-import ReferencedBy from './ReferencedBy'
+import ReferencedBy from './LazyReferencedBy'
 
 export {ReferencedBy}

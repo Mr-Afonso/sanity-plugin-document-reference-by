@@ -1,6 +1,6 @@
 # sanity-plugin-document-reference-by
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 > With this plugin you can check document references
 
@@ -27,7 +27,7 @@ export const defaultDocumentNodeResolver = (S) =>
 and at `sanity.config.js`:
 
 ```js
-import { deskTool } from 'sanity/desk'
+import { structureTool } from 'sanity/structure'
 import deskStructure, { defaultDocumentNodeResolver } from './deskStructure'
 
 export default defineConfig([
@@ -38,7 +38,7 @@ export default defineConfig([
     dataset: "dataset",
     basePath: '/basePath',
     plugins: [
-      deskTool({ structure: deskStructure, defaultDocumentNode: defaultDocumentNodeResolver }),
+      structureTool({ structure: deskStructure, defaultDocumentNode: defaultDocumentNodeResolver }),
     ],
     ...
   }
