@@ -49,6 +49,7 @@ jspm_packages
 
 # Cache
 .cache
+*.tsbuildinfo
 
 # Yalc
 .yalc

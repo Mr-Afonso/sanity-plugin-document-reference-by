@@ -10,7 +10,9 @@
   "compilerOptions": {
     "rootDir": ".",
     "outDir": "./dist",
+    "module": "preserve",
     "jsx": "react-jsx",
-    "emitDeclarationOnly": true
+    "allowJs": true,
+    "noEmit": true
   }
 }
